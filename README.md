@@ -455,7 +455,6 @@ at `y = 290`, starting at `x = 24` with a 44 px pitch:
 | Startup step | Increment the filled count, update the bar, wait 50 ms |
 | Final host retry window | 100 ms, polled for `start` in 1 ms steps |
 
-**Caption sources**
 The `images/captions/*.bmp` files are the editable sources for the six
 captions: six monochrome 80 x 8 BMP images. They are not compiled directly.
 The firmware uses the arrays in `src/lcd.c`, generated with
