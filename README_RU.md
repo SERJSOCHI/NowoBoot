@@ -60,21 +60,22 @@ GD32F30x Standard Peripheral Library (SPL). Область приложения 
 >
 > **Фотографии**
 >
-> ![Экран загрузчика с надписью WRITING APP...](images/photo_writing_app.JPG)
->
 > *Запись приложения: `WRITING APP...`*
 >
-> ![Экран загрузчика с надписью WRITING CAL...](images/photo_writing_cal.JPG)
+> ![Экран загрузчика с надписью WRITING APP...](images/photo_writing_app.JPG)
 >
 > *Запись калибровки: `WRITING CAL...`*
 >
-> ![Экран загрузчика с надписью LOADING...](images/photo_loading.JPG)
+> ![Экран загрузчика с надписью WRITING CAL...](images/photo_writing_cal.JPG)
 >
 > *Экран загрузчика: `LOADING...`*
 >
-> ![Меню Utility приложения OpenOWON](images/photo_OpenOWON.JPG)
+> ![Экран загрузчика с надписью LOADING...](images/photo_loading.JPG)
 >
 > *OpenOWON, меню Utility*
+>
+> ![Меню Utility приложения OpenOWON](images/photo_OpenOWON.JPG)
+>
 
 ## 2. Тактирование
 
