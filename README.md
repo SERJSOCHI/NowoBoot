@@ -60,9 +60,6 @@ the bootloader occupies the first 10 KiB of Flash.
 >
 > **Photos**
 >
-> ![Bootloader screen showing LOADING...](images/photo_loading.JPG)
->
-> *Bootloader screen: `LOADING...`*
 >
 > ![Bootloader screen showing WRITING APP...](images/photo_writing_app.JPG)
 >
@@ -71,6 +68,10 @@ the bootloader occupies the first 10 KiB of Flash.
 > ![Bootloader screen showing WRITING CAL...](images/photo_writing_cal.JPG)
 >
 > *Calibration upload: `WRITING CAL...`*
+>
+> ![Bootloader screen showing LOADING...](images/photo_loading.JPG)
+>
+> *Bootloader screen: `LOADING...`*
 >
 > ![OpenOWON Utility menu](images/photo_OpenOWON.JPG)
 >

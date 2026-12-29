@@ -60,10 +60,6 @@ GD32F30x Standard Peripheral Library (SPL). Область приложения 
 >
 > **Фотографии**
 >
-> ![Экран загрузчика с надписью LOADING...](images/photo_loading.JPG)
->
-> *Экран загрузчика: `LOADING...`*
->
 > ![Экран загрузчика с надписью WRITING APP...](images/photo_writing_app.JPG)
 >
 > *Запись приложения: `WRITING APP...`*
@@ -71,6 +67,10 @@ GD32F30x Standard Peripheral Library (SPL). Область приложения 
 > ![Экран загрузчика с надписью WRITING CAL...](images/photo_writing_cal.JPG)
 >
 > *Запись калибровки: `WRITING CAL...`*
+>
+> ![Экран загрузчика с надписью LOADING...](images/photo_loading.JPG)
+>
+> *Экран загрузчика: `LOADING...`*
 >
 > ![Меню Utility приложения OpenOWON](images/photo_OpenOWON.JPG)
 >
