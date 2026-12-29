@@ -455,16 +455,14 @@ at `y = 290`, starting at `x = 24` with a 44 px pitch:
 | Startup step | Increment the filled count, update the bar, wait 50 ms |
 | Final host retry window | 100 ms, polled for `start` in 1 ms steps |
 
-> [!NOTE]
-> **Caption sources**
->
-> The `images/captions/*.bmp` files are the editable sources for the six
-> captions: six monochrome 80 x 8 BMP images. They are not compiled directly.
-> The firmware uses the arrays in `src/lcd.c`, generated with
-> [image2cpp](https://javl.github.io/image2cpp/) in `vertical 1-bit-per-pixel`
-> format. Drawing uses the upper seven rows; the eighth BMP row is ignored.
-> After editing a BMP, regenerate the corresponding array and rebuild the
-> firmware. The current BMP files match the embedded arrays bit for bit.
+**Caption sources**
+The `images/captions/*.bmp` files are the editable sources for the six
+captions: six monochrome 80 x 8 BMP images. They are not compiled directly.
+The firmware uses the arrays in `src/lcd.c`, generated with
+[image2cpp](https://javl.github.io/image2cpp/) in `vertical 1-bit-per-pixel`
+format. Drawing uses the upper seven rows; the eighth BMP row is ignored.
+After editing a BMP, regenerate the corresponding array and rebuild the
+firmware. The current BMP files match the embedded arrays bit for bit.
 
 The FSM selects the caption and progress-bar update for each stage:
 
