@@ -55,7 +55,7 @@ the bootloader occupies the first 10 KiB of Flash.
 > Starting state: fully erased GD32F303CCT6; a backup copy of the calibration file is available.
 >
 > 1. The bootloader must be programmed over SWD. The `NowoBoot.bin` image is written at address `0x08000000`; `NowoBoot.hex` contains its load address. A J-Link or another SWD programmer can be used.
-> 2. The application must be programmed. No official application is available for this revision yet; in the future it can be written with the `tools/xdm2041_bootloader.py` host utility over USART0. The current priority is the open source [OpenOWON](https://github.com/halucinatedhex/OpenOWON) application (OpenOWON-Installer utility tested with NowoBoot). The project is under active development. Official support for XDM2041 in OpenOWON is not available yet. Hardware differences are minimal; the application can be launched after remapping the relay pins.
+> 2. The application must be programmed. No official application is available for this revision yet; in the future it can be written with the `tools/xdm2041_bootloader.py` host utility over USART0. The current priority is the open source [OpenOWON](https://github.com/halucinatedhex/OpenOWON) application (OpenOWON-Installer utility tested with NowoBoot). The project is under active development. Official support for XDM2041 in OpenOWON is not available yet, check for updates, or build the application yourself. Hardware differences are minimal; once the relay pins have been remapped and the screen rotation adjusted, the application can be built and run.
 > 3. The calibration must be programmed. The `tools/xdm2041_load_calibration.py` host utility is used for this over USART0 with the saved backup copy of the calibration file.
 >
 > **Photos**
